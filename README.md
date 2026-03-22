@@ -25,4 +25,3 @@ Welcome to the Bank Management System, a Python-based command-line application d
   - Funds Transfer
   - Date/Time Functions
   - OOPs Implementation
-  - Separate Account Number
